@@ -1,0 +1,51 @@
+body{
+  background-color:darkslategray;
+}
+.blog-post-card{
+  background-color:white;
+  border-radius:10px;
+  width:400px;
+  height:520px;
+  overflow: hidden;
+  text-align:center;
+}
+.post-img {
+  width:100%;
+  border-bottom: 5px solid #333333; 
+
+}
+.post-content{
+  padding:10px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.post-title{
+  color:rgb(68, 68, 68);
+  font-family:sans-serif;
+  font-size:1.8rem;
+  margin-bottom:5px;
+}
+.post-excerpt{
+  color:#535353;
+  font-weight:bold;
+  font-family:mono;
+  font-size:1.3rem;
+  line-height:0.9;
+  margin-top:0;
+}
+.readmore{
+  background-color:rgb(68, 68, 68);
+  border:2px solid rgb(68, 68, 68);
+  color:white;
+  font-family:sans-serif;
+  font-weight:semi-bold;
+  padding:10px;
+  border-radius:6px;
+  max-width:100px;
+}
+
+/* width: 100%; 
+  display: block; 
+  height: auto;     
+  border-bottom: 2px solid #333333;  */
